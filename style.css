@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #17243a;
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 80px 10%;
+    min-height: 250px;
+}
+
+#home {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #38bdf8;
+}
+
+section h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+#home a {
+    background: #38bdf8;
+    color: #101827;
+    text-decoration: none;
+    padding: 12px 20px;
+    width: fit-content;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #17243a;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+}
+/* Navigation improvements */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+}
+
+nav a {
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+/* Section styling */
+#about, #skills, #projects, #contact {
+    border-top: 1px solid #26364d;
+}
+
+/* Hover animation */
+#home a {
+    transition: 0.3s ease;
+}
+
+#home a:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Mobile navigation */
+@media (max-width: 600px) {
+    nav {
+        gap: 10px;
+    }
+}
